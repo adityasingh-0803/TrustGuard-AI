@@ -1,0 +1,13 @@
+
+gradio
+ddgs
+requests
+beautifulsoup4
+lxml
+sentence-transformers
+transformers
+torch
+pandas
+numpy
+scikit-learn
+plotly
